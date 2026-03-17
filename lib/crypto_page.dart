@@ -20,6 +20,14 @@ class CryptoPage extends StatelessWidget {
               context.read<CryptoBloc>().add(ClearCache());
             },
             icon: Icon(Icons.delete_outline),
+            tooltip: 'Очистить кеш',
+          ),
+          IconButton(
+            onPressed: () {
+              context.read<CryptoBloc>().add(ClearAllFavorites());
+            },
+            icon: Icon(Icons.delete_forever_rounded),
+            tooltip: 'Очистить избранное',
           ),
         ],
       ),

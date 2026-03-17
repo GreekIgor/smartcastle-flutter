@@ -48,4 +48,7 @@ class CryptoRepository {
       throw Exception('Ошибка API');
     }
   }
+
+
+  void clearAllFavorites() => _favoritesBox.clear();
 }

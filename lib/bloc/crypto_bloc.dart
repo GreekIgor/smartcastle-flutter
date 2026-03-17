@@ -72,5 +72,13 @@ class CryptoBloc extends Bloc<CryptoEvent, CryptoState> {
     on<FilterFavorites>((event, emit) {
       emit(state.copyWith(showOnlyFavorites: !state.showOnlyFavorites));
     });
+
+    on<ClearAllFavorites>((event, emit) {
+      cryptoRepository.clearAllFavorites();
+      emit(state.copyWith(
+        favoritesIds: <String>{},
+        showOnlyFavorites: false,
+      ));
+    });
   }
 }

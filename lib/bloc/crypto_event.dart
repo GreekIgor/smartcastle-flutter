@@ -14,3 +14,5 @@ class ToggleFavorite extends CryptoEvent {
 }
 
 class FilterFavorites extends CryptoEvent {}
+
+class ClearAllFavorites extends CryptoEvent {}
